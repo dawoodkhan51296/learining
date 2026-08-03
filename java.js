@@ -4,6 +4,7 @@ Public class main{
         system.out.print("hello"+name);
         int number=20;
         system.out.printin(number);
+        my changes
         float point=2.5;
         system.out.prinin(point);
 
