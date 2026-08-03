@@ -10,6 +10,8 @@ Public class main{
         system.out.printin(vovals);
         string n =dawood;
         system.out.printin(n);
+        hy i am in now
+        now i am frustrated
 
     }
 }
