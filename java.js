@@ -8,6 +8,8 @@ Public class main{
         system.out.prinin(point);
         char vovals ='c';
         system.out.printin(vovals);
+        string n =dawood;
+        system.out.printin(n);
 
     }
 }
